@@ -1,0 +1,19 @@
+[package]
+name = "corlib_macro_tests"
+version = "0.1.0"
+edition = "2024"
+license = "MIT OR Apache-2.0"
+description = "Seeing if the macros in Corlib Macros work."
+repository = "https://github.com/coruscateor/corlib"
+homepage = "https://coruscateor.com/projects/corlib"
+authors = ["Paul Saunders"]
+
+[dependencies]
+
+corlib = "=0.5.0"
+
+#corlib = { path="../corlib" } #Do not remove
+
+corlib_macros = "=0.2.0"
+
+#corlib_macros = { path="../corlib_macros" } #Do not remove
